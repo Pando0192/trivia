@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- מצב נבחר -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFCC80"/>
+            <corners android:radius="16dp"/>
+        </shape>
+    </item>
+
+    <!-- מצב רגיל -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF"/>
+            <stroke
+                android:width="2dp"
+                android:color="#FFB74D"/>
+            <corners android:radius="16dp"/>
+        </shape>
+    </item>
+</selector>
